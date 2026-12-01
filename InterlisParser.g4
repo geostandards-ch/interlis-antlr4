@@ -520,7 +520,7 @@ viewDef : VIEW Name
         baseExtensionDef*
         selection*
         EQ
-        viewAttributes?
+        viewAttributes
         constraintDef*
         END Name SEMI;
 
